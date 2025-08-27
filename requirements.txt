@@ -1,0 +1,44 @@
+# requirements-windows.txt
+# Python dependencies for RAG System (Windows-compatible)
+
+# Core dependencies
+python-dotenv==1.0.0
+pydantic==2.5.0
+
+# FastAPI and API dependencies
+fastapi==0.108.0
+uvicorn[standard]==0.25.0
+python-multipart==0.0.6
+
+# Streamlit UI
+streamlit==1.29.0
+
+# Elasticsearch
+elasticsearch==8.11.0
+
+# Google Drive API
+google-api-python-client==2.111.0
+google-auth==2.25.2
+google-auth-oauthlib==1.2.0
+google-auth-httplib2==0.2.0
+
+# PDF processing
+PyPDF2==3.0.1
+
+# LLM and embeddings
+transformers==4.36.2
+sentence-transformers==2.2.2
+torch==2.4.0  # Compatible with Python 3.12
+accelerate==0.25.0
+# bitsandbytes removed - not compatible with Windows
+
+# Ollama client (optional)
+requests==2.31.0
+
+# Utilities
+numpy==1.26.4  # Updated for Python 3.12
+pandas==2.1.4
+
+# Testing
+pytest==7.4.3
+pytest-asyncio==0.21.1

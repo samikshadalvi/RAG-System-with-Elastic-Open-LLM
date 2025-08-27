@@ -1,0 +1,124 @@
+# .gitignore
+# Git ignore file for RAG System project
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+venv/
+ENV/
+env/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Google Drive API
+credentials.json
+token.pickle
+token.json
+
+# Logs
+*.log
+logs/
+log/
+
+# Testing
+.coverage
+.pytest_cache/
+htmlcov/
+.tox/
+.hypothesis/
+.nox/
+
+# Jupyter Notebooks
+.ipynb_checkpoints
+*.ipynb
+
+# Data files
+data/
+*.pdf
+*.csv
+*.xlsx
+*.json
+!requirements.json
+!metadata.json
+
+# Model files
+models/
+*.pt
+*.pth
+*.bin
+*.safetensors
+
+# Elasticsearch data
+elasticsearch-data/
+
+# Streamlit
+.streamlit/
+
+# Cache
+*.cache
+.cache/
+__pycache__/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# OS files
+Thumbs.db
+desktop.ini
+
+# Backup files
+*.bak
+*.backup
+*~
+
+# Archives
+*.zip
+*.tar.gz
+*.rar
+
+# Secrets
+secrets/
+*.key
+*.pem
+*.crt
